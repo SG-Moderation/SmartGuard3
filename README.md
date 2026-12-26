@@ -1,5 +1,8 @@
 # SmartGuard3
 
+> [!WARNING]
+> Repository moved to: https://codeberg.org/ryany/SmartGuard3
+
 <img src="./assets/SmartGuard.png" align="right"
  alt="SmartGuard logo by s20 and GreenBlob" width="192" height="192">
 
